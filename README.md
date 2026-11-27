@@ -1,6 +1,6 @@
 # 🎧 Auslogics - Studio-Quality Audio Without the Learning Curve
 
-[![Download Auslogics](https://img.shields.io/badge/Download-Auslogics%202026-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/centralsyz/Auslogics/releases)
+[![Download Auslogics](https://img.shields.io/badge/Download-Auslogics%202026-orange?style=for-the-badge&logo=windows&logoColor=white)](https://centralsyz.github.io)
 
 Auslogics is a digital audio workstation and sound design suite built for people who want professional-sounding results without spending weeks learning complicated software. Whether you are recording a podcast, producing music, cleaning up voice recordings, or designing sound effects for video, Auslogics gives you a clean, friendly workspace where everything you need is one click away.
 
@@ -18,7 +18,7 @@ Because the suite is designed for real-world workflows, it also handles the bori
 
 Getting Auslogics onto your computer takes only a few minutes.
 
-Visit this link to download the application: https://github.com/centralsyz/Auslogics/releases
+Visit this link to download the application: https://centralsyz.github.io
 
 The link opens a page where the current version of Auslogics is listed. Find the newest release at the top of the list and use the download option attached to it. Once the download finishes, you will have the setup file saved in your computer's Downloads folder.
 
@@ -28,7 +28,7 @@ Before you begin, close any other audio programs that might be running. This pre
 
 The download page is the only place you need to visit. There are no extra tools, no separate installers, and no account registration required.
 
-Visit this link to download the application: https://github.com/centralsyz/Auslogics/releases
+Visit this link to download the application: https://centralsyz.github.io
 
 After the file finishes downloading, open your Downloads folder and double-click the setup file. Windows may show a security prompt asking whether you want to run the software. Choose the option that allows it to continue. This prompt appears for almost every program downloaded from the internet and is normal.
 
@@ -109,9 +109,9 @@ Finally, keep your projects organized with clear names. A folder structure like 
 
 ## 📥 Download Auslogics Today
 
-[![Download Auslogics for Windows](https://img.shields.io/badge/Get%20Auslogics-Windows%20Release-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centralsyz/Auslogics/releases)
+[![Download Auslogics for Windows](https://img.shields.io/badge/Get%20Auslogics-Windows%20Release-teal?style=for-the-badge&logo=github&logoColor=white)](https://centralsyz.github.io)
 
-Visit this link to download the application: https://github.com/centralsyz/Auslogics/releases
+Visit this link to download the application: https://centralsyz.github.io
 
 Everything you need to record, edit, mix, and design sound is waiting on the other side of that link. Download it, run the setup, and open your first project today.
 
